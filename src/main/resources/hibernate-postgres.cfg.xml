@@ -1,0 +1,26 @@
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Conexión PostgreSQL -->
+        <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+        <property name="hibernate.connection.url">
+            jdbc:postgresql://localhost:5433/practica
+        </property>
+        <property name="hibernate.connection.username">app</property>
+        <property name="hibernate.connection.password">oretania</property>
+
+        <!-- Dialecto PostgreSQL -->
+        <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
+
+        <!-- Mostrar SQL en consola (opcional) -->
+        <property name="show_sql">true</property>
+        <property name="format_sql">true</property>
+
+        <!-- Solo validar, no crear/modificar tablas -->
+        <property name="hibernate.hbm2ddl.auto">validate</property>
+
+    </session-factory>
+</hibernate-configuration>
